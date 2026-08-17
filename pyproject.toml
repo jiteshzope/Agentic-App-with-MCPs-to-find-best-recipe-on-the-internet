@@ -1,0 +1,14 @@
+[project]
+name = "mcp-recipe-research-agent"
+version = "0.1.0"
+description = "An OpenAI Agents SDK agent given three MCP servers - Playwright to browse the web, filesystem for a sandbox, and memory to carry knowledge between runs - returning a structured recipe"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp<2",
+    "openai-agents>=0.15.1",
+    "pydantic>=2",
+    "python-dotenv>=1.2.2",
+]
+
+[tool.uv]
+package = false
